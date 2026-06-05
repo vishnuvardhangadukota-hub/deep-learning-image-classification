@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+
+# Dataset (too large for GitHub; re-download with src/download_data.py)
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp

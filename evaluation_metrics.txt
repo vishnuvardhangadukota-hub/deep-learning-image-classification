@@ -1,0 +1,15 @@
+--- Cats vs Dogs Classifier Evaluation Metrics ---
+Test Accuracy:  0.9911
+Test Precision: 0.9868
+Test Recall:    0.9956
+Test F1-Score:  0.9912
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         Cat       1.00      0.99      0.99       225
+         Dog       0.99      1.00      0.99       225
+
+    accuracy                           0.99       450
+   macro avg       0.99      0.99      0.99       450
+weighted avg       0.99      0.99      0.99       450
